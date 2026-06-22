@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#070708"/>
+  <circle cx="120" cy="120" r="320" fill="#cdfd50" opacity="0.10"/>
+  <circle cx="1080" cy="560" r="360" fill="#78aaff" opacity="0.08"/>
+  <g fill="none" stroke="#cdfd50" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 150v92"/>
+    <path d="M108 212l42 42 42-42"/>
+    <path d="M112 286h76"/>
+  </g>
+  <text x="240" y="250" fill="#f4f3ef" font-family="'Space Grotesk',sans-serif" font-size="76" font-weight="600" letter-spacing="-2">Multi Downloader</text>
+  <text x="150" y="360" fill="#9a9a93" font-family="'Plus Jakarta Sans',sans-serif" font-size="38" font-weight="400">Pega un enlace. Guarda video o audio.</text>
+  <text x="150" y="470" fill="#cdfd50" font-family="'Plus Jakarta Sans',sans-serif" font-size="30" font-weight="500">YouTube · TikTok · Instagram · Facebook · +1000 sitios</text>
+  <text x="150" y="540" fill="#6a6a64" font-family="'Plus Jakarta Sans',sans-serif" font-size="26" font-weight="400">Gratis · Sin anuncios · MP4 y MP3</text>
+</svg>

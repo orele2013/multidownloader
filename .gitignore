@@ -1,0 +1,15 @@
+# Binarios descargados por scripts/setup.js (no versionar, son pesados)
+bin/
+
+# Dependencias
+node_modules/
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+
+# Descargas temporales del servidor
+tmp/
+downloads/
+*.part

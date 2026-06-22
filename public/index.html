@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070708" />
+  <meta name="description" content="Descarga video y audio de YouTube, TikTok, Instagram, Facebook y mas de 1000 sitios. Gratis, sin anuncios, MP4 y MP3 en segundos. Pega el enlace y listo." />
+  <link rel="canonical" href="https://TU-DOMINIO.com/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Multi Downloader" />
+  <meta property="og:title" content="Multi Downloader — descarga video y audio de cualquier enlace" />
+  <meta property="og:description" content="Descarga video (MP4) o solo audio (MP3) de YouTube, TikTok, Instagram, Facebook y mas. Gratis, rapido y sin anuncios." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://TU-DOMINIO.com/" />
+  <meta property="og:image" content="https://TU-DOMINIO.com/icons/og-image.svg" />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Multi Downloader — descarga video y audio de cualquier enlace" />
+  <meta name="twitter:description" content="Descarga video (MP4) o solo audio (MP3) de YouTube, TikTok, Instagram, Facebook y mas. Gratis y sin anuncios." />
+  <meta name="twitter:image" content="https://TU-DOMINIO.com/icons/og-image.svg" />
+
+  <title>Multi Downloader — descarga video y audio de YouTube, TikTok y mas</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+  <link rel="apple-touch-icon" href="/icons/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Datos estructurados para buscadores y motores de IA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Multi Downloader",
+    "url": "https://TU-DOMINIO.com/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web, iOS, Android, Windows, macOS",
+    "description": "Descarga video (MP4) y audio (MP3) de YouTube, TikTok, Instagram, Facebook y mas de 1000 sitios. Gratis, sin anuncios y sin registro.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "featureList": [
+      "Descarga video en MP4 (1080p, 720p, 480p)",
+      "Extrae solo el audio en MP3",
+      "Compatible con YouTube, TikTok, Instagram, Facebook, X, Twitch y mas",
+      "Instalable como app (PWA)",
+      "Sin anuncios ni registro"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Como descargo un video con Multi Downloader?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Copia el enlace del video desde YouTube, TikTok, Instagram o cualquier sitio compatible, pegalo en la barra de Multi Downloader y pulsa Analizar. Despues elige el formato: video MP4 en la calidad que quieras o solo audio MP3. La descarga empieza al instante, sin esperas ni redirecciones." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Que plataformas son compatibles?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Multi Downloader funciona con YouTube, TikTok, Instagram, Facebook, X (Twitter), Twitch y mas de 1000 sitios, gracias al motor yt-dlp. Solo necesitas pegar el enlace publico del video o la cancion que quieras guardar." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo descargar solo el audio en MP3?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Si. Pega el enlace, pulsa Analizar y elige la opcion MP3. Multi Downloader extrae el audio en la maxima calidad disponible y lo convierte a MP3 automaticamente, ideal para guardar canciones, podcasts o entrevistas sin el video." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Multi Downloader es gratis y tiene anuncios?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Es totalmente gratis, sin anuncios, sin registro y sin limites de descargas. No hay ventanas emergentes ni redirecciones: pegas el enlace y descargas directamente el archivo a tu dispositivo." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En que calidad puedo descargar los videos?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Puedes elegir entre calidades rapidas (1080p Full HD, 720p HD o 480p ligero) en formato MP4, o abrir la pestaña Todos los formatos para seleccionar la resolucion exacta que ofrezca el video original, hasta 4K cuando esta disponible." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Es legal descargar videos?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Descargar contenido propio o con licencia libre es legal. Descargar material protegido por derechos de autor sin permiso puede infringir los terminos de cada plataforma y la ley. Usa Multi Downloader solo para contenido tuyo o que tengas autorizacion para guardar." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Capa de grano fija sobre todo, sin capturar el puntero -->
+  <div class="grain" aria-hidden="true"></div>
+  <!-- Orbes de luz ambiental (mesh radial) -->
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <!-- Nav flotante tipo isla de vidrio -->
+  <nav class="nav-island">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 4v10" /><path d="M7.5 10.5 12 15l4.5-4.5" /><path d="M5 19h14" />
+        </svg>
+      </span>
+      <span class="brand-name">Multi<span class="brand-thin">downloader</span></span>
+    </a>
+    <button id="installBtn" class="nav-cta" hidden>
+      Instalar
+      <span class="cta-dot" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+      </span>
+    </button>
+  </nav>
+
+  <main class="shell">
+    <!-- Hero -->
+    <section class="hero reveal">
+      <span class="eyebrow">Video · Audio · Sin anuncios</span>
+      <h1 class="display">
+        Pega un enlace.<br />
+        <span class="accent-text">Guárdalo.</span>
+      </h1>
+      <p class="lede">
+        Extrae el video o solo el audio de YouTube, TikTok, Instagram, Facebook y cientos de sitios más. Sin redirecciones ni esperas raras.
+      </p>
+
+      <!-- Buscador: double-bezel de vidrio + botón isla -->
+      <form id="searchForm" class="search-bezel reveal" style="--d: 80ms">
+        <div class="search-core">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17H7A4 4 0 0 1 7 9h2" /><path d="M15 7h2a4 4 0 0 1 0 8h-2" /><path d="M8 12h8" /></svg>
+          </span>
+          <input
+            id="urlInput"
+            type="url"
+            inputmode="url"
+            placeholder="https://..."
+            aria-label="Enlace del video"
+            autocomplete="off"
+            spellcheck="false"
+            required
+          />
+          <button type="submit" id="searchBtn" class="island-btn">
+            <span class="btn-label">Analizar</span>
+            <span class="btn-dot" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+            </span>
+          </button>
+        </div>
+      </form>
+
+      <ul class="sources" aria-label="Plataformas compatibles">
+        <li>YouTube</li><li>TikTok</li><li>Instagram</li><li>Facebook</li><li>X</li><li>Twitch</li><li>+1000</li>
+      </ul>
+
+      <p id="status" class="status" role="status" hidden></p>
+    </section>
+
+    <!-- Resultado -->
+    <section id="result" class="result" hidden>
+      <article class="media-bezel reveal">
+        <div class="media-core">
+          <div class="thumb-wrap">
+            <img id="thumb" class="thumb" alt="Miniatura del video" />
+            <span id="duration" class="duration"></span>
+          </div>
+          <div class="meta">
+            <span id="source" class="source"></span>
+            <h2 id="title"></h2>
+            <p id="uploader" class="uploader"></p>
+          </div>
+        </div>
+      </article>
+
+      <div class="tabs reveal" style="--d: 60ms" role="tablist">
+        <button class="tab active" data-tab="quick" role="tab">Rápido</button>
+        <button class="tab" data-tab="formats" role="tab">Todos los formatos</button>
+      </div>
+
+      <!-- Pestaña rápida: bento asimétrico, no 4 cuadrados iguales -->
+      <div id="tab-quick" class="tab-panel">
+        <div class="bento">
+          <button class="opt opt-audio" data-mode="audio">
+            <span class="opt-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12" /><circle cx="6" cy="18" r="3" /><circle cx="16" cy="16" r="3" /></svg>
+            </span>
+            <span class="opt-text"><strong>MP3</strong><small>Solo audio · máxima calidad</small></span>
+            <span class="opt-go" aria-hidden="true">↓</span>
+          </button>
+          <button class="opt" data-mode="video" data-quality="1080">
+            <strong>1080p</strong><small>MP4 · Full HD</small>
+          </button>
+          <button class="opt" data-mode="video" data-quality="720">
+            <strong>720p</strong><small>MP4 · HD</small>
+          </button>
+          <button class="opt" data-mode="video" data-quality="480">
+            <strong>480p</strong><small>MP4 · ligero</small>
+          </button>
+        </div>
+      </div>
+
+      <div id="tab-formats" class="tab-panel" hidden>
+        <ul id="formatList" class="format-list"></ul>
+      </div>
+    </section>
+
+    <div id="downloads" class="downloads" aria-live="polite"></div>
+
+    <!-- FAQ: respuestas auto-contenidas y extractables por motores de IA -->
+    <section class="faq reveal" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="faq-head">Preguntas frecuentes</h2>
+
+      <div class="faq-item">
+        <h3>¿Cómo descargo un video con Multi Downloader?</h3>
+        <p>Copia el enlace del video desde YouTube, TikTok, Instagram o cualquier sitio compatible, pégalo en la barra de arriba y pulsa <strong>Analizar</strong>. Después elige el formato: video MP4 en la calidad que quieras o solo audio MP3. La descarga empieza al instante, sin esperas ni redirecciones.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿Qué plataformas son compatibles?</h3>
+        <p>Funciona con YouTube, TikTok, Instagram, Facebook, X (Twitter), Twitch y más de 1000 sitios gracias al motor yt-dlp. Solo necesitas pegar el enlace público del video o la canción que quieras guardar.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿Puedo descargar solo el audio en MP3?</h3>
+        <p>Sí. Pega el enlace, pulsa Analizar y elige la opción <strong>MP3</strong>. Multi Downloader extrae el audio en la máxima calidad disponible y lo convierte a MP3 automáticamente, ideal para guardar canciones, podcasts o entrevistas sin el video.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿Es gratis y tiene anuncios?</h3>
+        <p>Es totalmente gratis, sin anuncios, sin registro y sin límites de descargas. No hay ventanas emergentes ni redirecciones: pegas el enlace y descargas directamente el archivo a tu dispositivo.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿En qué calidad puedo descargar los videos?</h3>
+        <p>Puedes elegir calidades rápidas (1080p Full HD, 720p HD o 480p ligero) en MP4, o abrir la pestaña <strong>Todos los formatos</strong> para seleccionar la resolución exacta del video original, hasta 4K cuando está disponible.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿Es legal descargar videos?</h3>
+        <p>Descargar contenido propio o con licencia libre es legal. Descargar material protegido por derechos de autor sin permiso puede infringir los términos de cada plataforma y la ley. Úsalo solo para contenido tuyo o que tengas autorización para guardar.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-note">Úsalo solo para contenido propio o con permiso. Respeta los derechos de autor.</p>
+    <p class="footer-mark">Hecho con yt-dlp · funciona en tu máquina</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

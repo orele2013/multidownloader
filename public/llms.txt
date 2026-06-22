@@ -1,0 +1,24 @@
+# Multi Downloader
+
+> Aplicacion web gratuita para descargar video (MP4) y audio (MP3) de YouTube, TikTok, Instagram, Facebook, X, Twitch y mas de 1000 sitios. Sin anuncios, sin registro y sin limites. Instalable como PWA.
+
+Multi Downloader permite pegar el enlace de un video y guardarlo al instante en el dispositivo, eligiendo entre video en varias calidades (1080p, 720p, 480p o el formato exacto del original) o solo audio en MP3. Esta construido sobre el motor yt-dlp y funciona en cualquier navegador moderno.
+
+## Como funciona
+- Pega el enlace publico del video
+- Pulsa "Analizar" para ver titulo, miniatura y formatos
+- Elige MP4 (video) o MP3 (audio) y descarga directamente
+
+## Caracteristicas
+- Gratis, sin anuncios, sin registro
+- Video MP4 hasta 4K segun el original
+- Audio MP3 en maxima calidad
+- Compatible con +1000 sitios (YouTube, TikTok, Instagram, Facebook, X, Twitch...)
+- App instalable (PWA) en movil y escritorio
+
+## Enlaces
+- Inicio: https://TU-DOMINIO.com/
+- Preguntas frecuentes: https://TU-DOMINIO.com/#faq-title
+
+## Aviso legal
+Usar solo para contenido propio o con permiso. Descargar material protegido sin autorizacion puede infringir los terminos de las plataformas y los derechos de autor.

@@ -1,0 +1,28 @@
+# Multi Downloader — robots.txt
+# Permitimos buscadores y motores de IA (para poder ser citados en respuestas).
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Bots de IA explicitamente permitidos
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# Bloqueamos solo el crawler de entrenamiento masivo (Common Crawl)
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://TU-DOMINIO.com/sitemap.xml
