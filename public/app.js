@@ -201,4 +201,25 @@ installBtn.addEventListener('click', async () => {
   await deferredPrompt.userChoice;
   deferredPrompt = null;
   installBtn.hidden = true;
+  // marcar visualmente como instalada
+  document.body.classList.add('pwa-installed');
 });
+
+// Detectar si la PWA ya está instalada y aplicar clase al body
+function setPWAInstalled(installed) {
+  document.body.classList.toggle('pwa-installed', !!installed);
+  if (installBtn) installBtn.hidden = !!installed;
+}
+
+function detectPWA() {
+  const isStandalone = window.matchMedia && window.matchMedia('(display-mode: standalone)').matches
+    || window.navigator.standalone === true;
+  setPWAInstalled(isStandalone);
+}
+
+window.addEventListener('appinstalled', () => setPWAInstalled(true));
+if (window.matchMedia) {
+  try { window.matchMedia('(display-mode: standalone)').addEventListener('change', (e) => setPWAInstalled(e.matches)); } catch (e) { /* older browsers */ }
+}
+// Ejecutar detección temprano
+detectPWA();

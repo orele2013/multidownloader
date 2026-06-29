@@ -99,6 +99,8 @@ body {
   border: 1px solid rgba(205, 253, 80, 0.25);
 }
 .brand-mark svg { width: 17px; height: 17px; }
+
+.brand-mark img { width: 100%; height: 100%; display: block; border-radius: inherit; }
 .brand-name {
   font-family: "Space Grotesk", sans-serif; font-weight: 600;
   font-size: 1rem; letter-spacing: -0.02em;
@@ -120,6 +122,25 @@ body {
 .cta-dot { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: rgba(0, 0, 0, 0.14); transition: transform 0.4s var(--ease); }
 .cta-dot svg { width: 14px; height: 14px; }
 .nav-cta:hover .cta-dot { transform: translateX(2px); }
+
+/* Estilos cuando la PWA está instalada: header compacto y marca refinada */
+.pwa-installed .nav-island {
+  width: min(100% - 28px, 560px);
+  margin-top: 12px;
+  padding: 10px 14px;
+  height: 56px;
+  background: rgba(8, 8, 10, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6), 0 1px 1px rgba(255,255,255,0.02) inset;
+}
+.pwa-installed .brand-mark {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: none; border: none; padding: 0;
+}
+.pwa-installed .brand-mark img { width: 100%; height: 100%; object-fit: cover; }
+.pwa-installed .brand-name { font-weight: 600; font-size: 1rem; }
+.pwa-installed .brand-thin { color: rgba(244,243,239,0.86); font-weight: 400; opacity: 0.95; }
+.pwa-installed .nav-cta { display: none; }
 
 /* ============================================================
    Shell / layout

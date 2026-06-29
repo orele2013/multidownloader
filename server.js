@@ -113,9 +113,11 @@ async function handleDownload(req, res, url) {
   const outTmpl = path.join(tmpDir, 'media.%(ext)s');
   const args = [
     '--no-playlist', '--no-warnings', '--no-part',
-    '--ffmpeg-location', FFMPEG,
     '-o', outTmpl,
   ];
+  // Solo pasar --ffmpeg-location si apunta a un binario real; con el nombre
+  // pelado yt-dlp lo trata como ruta literal y no encuentra ffmpeg/ffprobe.
+  if (FFMPEG !== 'ffmpeg') args.push('--ffmpeg-location', FFMPEG);
 
   if (mode === 'audio') {
     args.push('-x', '--audio-format', 'mp3', '--audio-quality', '0');
